@@ -1,0 +1,39 @@
+.main-layout {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.layout-header {
+    height: var(--header-height);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-color-secondary);
+}
+
+.layout-body {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+}
+
+.layout-toolbar {
+    width: var(--toolbar-width);
+    border-right: 1px solid var(--border-color);
+    background-color: var(--bg-color-secondary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.layout-content {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
